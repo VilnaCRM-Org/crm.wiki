@@ -1,5 +1,5 @@
 # Module Federation vs Single SPA
-* Status: Proposed
+* Status: Approved
 * Deciders: [@kravalg](https://github.com/kravalg)
 * Date: 2025-06-09
 
